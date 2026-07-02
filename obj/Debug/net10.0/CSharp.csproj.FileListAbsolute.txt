@@ -1,0 +1,15 @@
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\bin\Debug\net10.0\CSharp.exe
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\bin\Debug\net10.0\CSharp.deps.json
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\bin\Debug\net10.0\CSharp.runtimeconfig.json
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\bin\Debug\net10.0\CSharp.dll
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\bin\Debug\net10.0\CSharp.pdb
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.AssemblyInfoInputs.cache
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.AssemblyInfo.cs
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.csproj.CoreCompileInputs.cache
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.sourcelink.json
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.dll
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\refint\CSharp.dll
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.pdb
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\CSharp.genruntimeconfig.cache
+C:\Users\arthu\Documents\Dev\CSharp\calculator-csharp\obj\Debug\net10.0\ref\CSharp.dll
